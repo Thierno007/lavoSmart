@@ -1,0 +1,1 @@
+LavoSmart est une application web de gestion de laverie qui permet aux clients de déposer leurs vêtements pour différents services (lavage, repassage, nettoyage à sec) et de suivre l'état de leur commande en temps réel. Les administrateurs peuvent gérer les commandes, les clients, les tarifs et les paiement
